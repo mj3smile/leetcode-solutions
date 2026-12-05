@@ -1,20 +1,22 @@
 class Solution:
-    def longestConsecutive(self, nums: List[int]) -> int:
-        items = set(nums)
-        result = 0
-
-        calculated = set()
+    def longestConsecutive(self, nums: list[int]) -> int:
+        items = set()
         for n in nums:
-            if n - 1 in items or n in calculated:
+            items.add(n)
+        
+        result = 0
+        visited = set()
+        for n in nums:
+            if n - 1 in items or n in visited:
                 continue
-            
+
+            visited.add(n)
+            i = n
             length = 1
-            curr = n
-            while curr + 1 in items:
+            while i + 1 in items:
+                i += 1
                 length += 1
-                curr = curr + 1
             
-            calculated.add(n)
             result = max(result, length)
         
         return result
