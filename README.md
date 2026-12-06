@@ -399,6 +399,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/mj3smile/leetcode-solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/mj3smile/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/mj3smile/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [0337-house-robber-iii](https://github.com/mj3smile/leetcode-solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0341-flatten-nested-list-iterator](https://github.com/mj3smile/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0721-accounts-merge](https://github.com/mj3smile/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
@@ -409,6 +410,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | ------- | ------- |
 | [0130-surrounded-regions](https://github.com/mj3smile/leetcode-solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/mj3smile/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/mj3smile/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [0721-accounts-merge](https://github.com/mj3smile/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/mj3smile/leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/mj3smile/leetcode-solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
@@ -441,12 +443,14 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/mj3smile/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/mj3smile/leetcode-solutions/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mj3smile/leetcode-solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/mj3smile/leetcode-solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/mj3smile/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mj3smile/leetcode-solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -455,6 +459,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0207-course-schedule](https://github.com/mj3smile/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/mj3smile/leetcode-solutions/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
