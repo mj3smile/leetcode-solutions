@@ -1,22 +1,16 @@
 class Solution:
     def mostBooked(self, n: int, meetings: list[list[int]]) -> int:
-        # def sort(x):
-        #     return x[0]
+        def sort(x):
+            return x[0]
         
-        # meetings.sort(key=sort)
-        delayed = list()
-        for m in meetings:
-            heapq.heappush(delayed, m)
-
+        meetings.sort(key=sort)
         available = [i for i in range(n)]
         heapq.heapify(available)
 
         use_count = dict()
         in_use = list()
 
-        # delayed = list()
-        while delayed:
-            start, end = heapq.heappop(delayed)
+        for start, end in meetings:
             while in_use and in_use[0][0] <= start:
                 _, room = heapq.heappop(in_use)
                 heapq.heappush(available, room)
