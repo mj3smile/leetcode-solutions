@@ -1,33 +1,31 @@
 class Solution:
-    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        self.pairs = [[] for _ in range(numCourses)]
-        self.cache = dict()
-
-        for p in prerequisites:
-            self.pairs[p[0]].append(p[1])
+    def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
+        prereqs = dict()
+        for course, prereq in prerequisites:
+            prereqs[course] = prereqs.get(course, set())
+            prereqs[course].add(prereq)
         
-        # print("pairs:", self.pairs)
-        for course in range(len(self.pairs)):
-            # print("================")
-            # print("course:", course)
-            if not self.isCompletable(course, set()):
+        cache = dict()
+        def canTake(course, visited):
+            if course not in prereqs:
+                return True
+            if course in cache:
+                return cache[course]
+            if course in visited:
                 return False
-                
+            
+            result = True
+            visited.add(course)
+            for p in prereqs[course]:
+                if not canTake(p, visited):
+                    result = False
+                    break
+            
+            cache[course] = result
+            return result
+
+        for c in range(numCourses):
+            if not canTake(c, set()):
+                return False
+        
         return True
-    
-    def isCompletable(self, course, visited_course) -> bool:
-        if course in visited_course:
-            return False
-        
-        if course in self.cache:
-            return self.cache[course]
-        
-        result = True
-        visited_course.add(course)
-        for prerequisite in self.pairs[course]:
-            result = result and self.isCompletable(prerequisite, visited_course)
-        visited_course.remove(course)
-        self.cache[course] = result
-        
-        # print("course:", course, "visited:", visited_course, "result", result)
-        return result
