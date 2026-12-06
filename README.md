@@ -63,6 +63,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mj3smile/leetcode-solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/mj3smile/leetcode-solutions/tree/main/2134-minimum-swaps-to-group-all-1s-together-ii/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/mj3smile/leetcode-solutions/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2402-meeting-rooms-iii](https://github.com/mj3smile/leetcode-solutions/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/mj3smile/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 | [2601-prime-subtraction-operation](https://github.com/mj3smile/leetcode-solutions/tree/main/2601-prime-subtraction-operation/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/mj3smile/leetcode-solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
@@ -111,6 +112,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | [1046-last-stone-weight](https://github.com/mj3smile/leetcode-solutions/tree/main/1046-last-stone-weight/) | Easy |
 | [1094-car-pooling](https://github.com/mj3smile/leetcode-solutions/tree/main/1094-car-pooling/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/mj3smile/leetcode-solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
+| [2402-meeting-rooms-iii](https://github.com/mj3smile/leetcode-solutions/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/mj3smile/leetcode-solutions/tree/main/2530-maximal-score-after-applying-k-operations/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -279,6 +281,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | [2013-detect-squares](https://github.com/mj3smile/leetcode-solutions/tree/main/2013-detect-squares/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mj3smile/leetcode-solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/mj3smile/leetcode-solutions/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2402-meeting-rooms-iii](https://github.com/mj3smile/leetcode-solutions/tree/main/2402-meeting-rooms-iii/) | Hard |
 | [2405-optimal-partition-of-string](https://github.com/mj3smile/leetcode-solutions/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/mj3smile/leetcode-solutions/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 ## Two Pointers
@@ -322,6 +325,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/mj3smile/leetcode-solutions/tree/main/1647-minimum-deletions-to-make-character-frequencies-unique/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/mj3smile/leetcode-solutions/tree/main/1846-maximum-element-after-decreasing-and-rearranging/) | Medium |
 | [2285-maximum-total-importance-of-roads](https://github.com/mj3smile/leetcode-solutions/tree/main/2285-maximum-total-importance-of-roads/) | Medium |
+| [2402-meeting-rooms-iii](https://github.com/mj3smile/leetcode-solutions/tree/main/2402-meeting-rooms-iii/) | Hard |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -385,6 +389,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | [1094-car-pooling](https://github.com/mj3smile/leetcode-solutions/tree/main/1094-car-pooling/) | Medium |
 | [1260-shift-2d-grid](https://github.com/mj3smile/leetcode-solutions/tree/main/1260-shift-2d-grid/) | Easy |
 | [1929-concatenation-of-array](https://github.com/mj3smile/leetcode-solutions/tree/main/1929-concatenation-of-array/) | Easy |
+| [2402-meeting-rooms-iii](https://github.com/mj3smile/leetcode-solutions/tree/main/2402-meeting-rooms-iii/) | Hard |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
