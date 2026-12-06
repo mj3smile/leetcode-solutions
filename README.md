@@ -108,6 +108,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | [0347-top-k-frequent-elements](https://github.com/mj3smile/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/mj3smile/leetcode-solutions/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/mj3smile/leetcode-solutions/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
+| [0743-network-delay-time](https://github.com/mj3smile/leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0912-sort-an-array](https://github.com/mj3smile/leetcode-solutions/tree/main/0912-sort-an-array/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/mj3smile/leetcode-solutions/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1046-last-stone-weight](https://github.com/mj3smile/leetcode-solutions/tree/main/1046-last-stone-weight/) | Easy |
@@ -404,6 +405,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | [0337-house-robber-iii](https://github.com/mj3smile/leetcode-solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0341-flatten-nested-list-iterator](https://github.com/mj3smile/leetcode-solutions/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0721-accounts-merge](https://github.com/mj3smile/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
+| [0743-network-delay-time](https://github.com/mj3smile/leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/mj3smile/leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/mj3smile/leetcode-solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Breadth-First Search
@@ -413,6 +415,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | [0200-number-of-islands](https://github.com/mj3smile/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/mj3smile/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
 | [0721-accounts-merge](https://github.com/mj3smile/leetcode-solutions/tree/main/0721-accounts-merge/) | Medium |
+| [0743-network-delay-time](https://github.com/mj3smile/leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/mj3smile/leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/mj3smile/leetcode-solutions/tree/main/2415-reverse-odd-levels-of-binary-tree/) | Medium |
 ## Union-Find
@@ -446,6 +449,7 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/mj3smile/leetcode-solutions/tree/main/0207-course-schedule/) | Medium |
+| [0743-network-delay-time](https://github.com/mj3smile/leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/mj3smile/leetcode-solutions/tree/main/1557-minimum-number-of-vertices-to-reach-all-nodes/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/mj3smile/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/mj3smile/leetcode-solutions/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
@@ -508,4 +512,12 @@ Collection of my LeetCode problem solutions to ace the coding interview! - Creat
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/mj3smile/leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/mj3smile/leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0743-network-delay-time](https://github.com/mj3smile/leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 <!---LeetCode Topics End-->
