@@ -1,24 +1,23 @@
 class Solution:
     def numIslands(self, grid: List[List[str]]) -> int:
-        islands = 0
+        ROWS = len(grid)
+        COLS = len(grid[0])
         visited = set()
-        
-        def dfs(r, c):
-            rowlen, collen = len(grid), len(grid[0])
-            if min(r, c) < 0 or r == rowlen or c == collen or grid[r][c] == "0" or (r, c) in visited:
-                return 0
+
+        def markVisited(r, c):
+            if r < 0 or r >= ROWS or c < 0 or c >= COLS or grid[r][c] == "0" or (r, c) in visited:
+                return
             
             visited.add((r, c))
-            dfs(r, c + 1)
-            dfs(r, c - 1)
-            dfs(r + 1, c)
-            dfs(r - 1, c)
-            
-            return 1
+            for nr, nc in [[0, 1], [0, -1], [1, 0], [-1, 0]]:
+                markVisited(r + nr, c + nc)
         
-        for r in range(len(grid)):
-            for c in range(len(grid[r])):
-                islands += dfs(r, c)
+        result = 0
+        for r in range(ROWS):
+            for c in range(COLS):
+                if grid[r][c] == "1" and (r, c) not in visited:
+                    result += 1
+                    markVisited(r, c)
         
-        return islands
+        return result
             
