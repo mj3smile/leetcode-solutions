@@ -24,7 +24,8 @@ class Solution:
             visited.add((x, y))
             result += d
             for ad, ap in adjacents.get((x, y), list()):
-                heapq.heappush(paths, [ad, ap])
+                if (ap[0], ap[1]) not in visited:
+                    heapq.heappush(paths, [ad, ap])
             
         return result
 
