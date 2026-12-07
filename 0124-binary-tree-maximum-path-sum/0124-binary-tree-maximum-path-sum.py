@@ -5,19 +5,29 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def maxPathSum(self, root: Optional[TreeNode]) -> int:
-        self.result = -1000
-        self.calculateMaxPath(root)
-        return self.result
-    
-    def calculateMaxPath(self, root):
-        if not root:
-            return 0
+    def maxPathSum(self, root: TreeNode | None) -> int:
+        result = 0
+        found = False
 
-        # self.result = max(self.result, root.val)
-        left = self.calculateMaxPath(root.left)
-        right = self.calculateMaxPath(root.right)
-        self.result = max(self.result, root.val, root.val + left + right, root.val + left, root.val + right)
+        def pathSum(root):
+            if not root:
+                return 0
+            
+            left = pathSum(root.left)
+            right = pathSum (root.right)
+            
+            r = [root.val + left, root.val + right, root.val]
+            total = root.val + left + right
+            max_total = max(total, max(r))
+
+            nonlocal result, found
+            if not found:
+                result = max_total
+                found = True
+            else:
+                result = max(result, max_total)
+            
+            return max(r)
         
-        root.val = max(root.val, root.val + max(left, right))
-        return root.val
+        pathSum(root)
+        return result
