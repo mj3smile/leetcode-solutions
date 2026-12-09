@@ -42,8 +42,6 @@ class Solution:
         
         if p == q:
             return q
-        # if parents[q] == p:
-        #     return p
 
         while p in parents and q in parents and parents[p] != parents[q]:
             p = parents[p]
