@@ -40,10 +40,10 @@ class Solution:
             for _ in range(q_level - p_level):
                 q = parents[q]
         
-        if p == q or parents[p] == q:
+        if p == q:
             return q
-        if parents[q] == p:
-            return p
+        # if parents[q] == p:
+        #     return p
 
         while p in parents and q in parents and parents[p] != parents[q]:
             p = parents[p]
