@@ -16,7 +16,6 @@ class Solution:
         queue.append(node)
 
         clones = dict()
-        adjacents = dict()
         originals = dict()
         while queue:
             for _ in range(len(queue)):
