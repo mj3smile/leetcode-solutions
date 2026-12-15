@@ -17,6 +17,8 @@ class Heap:
     def pop(self):
         if len(self.items) == 1:
             return None
+        if len(self.items) == 2:
+            return self.items.pop()
 
         popped = self.items[1]
         self.items[1] = self.items.pop()
